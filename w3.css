@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.c01{
+         font-family: "Lato", sans-serif;
+         /* font-weight:light; */
+         /* font-size: ; */
+
+}
+header{
+    background-color:rgb(244, 67, 54);
+}
+
+.c1{
+   background-color: rgb(244, 67, 54);
+   height: 59px;
+   width: 100%;
+   /* background-size: cover; */
+   /* background-position: top; */
+   /* position: sticky; */
+   position: fixed;
+   display: flex;
+   flex-wrap: wrap;
+   cursor:pointer;
+   top: 0%;
+   box-shadow: 1px 0px 5px rgb(0, 0, 0);
+   
+   /* align-items: center; */
+}
+.button1{
+    background-color: whitesmoke;
+    color: black;
+    height: 59px;
+    width: 100px;
+    cursor: pointer;
+    border:0px;
+    font-size: large;
+    /* transition: 0.3 ease; */
+    align-items: center;
+
+}
+.button1:hover{
+    background-color: grey;
+}
+.button2{
+    background-color: rgba(255, 0, 0, 0);
+    color: white;
+    height: 59px;
+    width: 100px;
+    cursor: pointer;
+    border:0px;
+    font-size: large;
+    /* transition: 0.3 ease; */
+
+}
+.button2:hover{
+    background-color: whitesmoke;
+    color: black;
+
+}
+/* .c2{
+    flex-wrap: wrap;
+    display: flex;
+    
+} */
+#d1{
+    background-color:rgb(244, 67, 54);
+    color: white;
+    height: 550px;
+    width: 100%;
+    align-items: center;
+}
+#d2{
+    padding-top: 100px;
+    text-align: center;
+    padding-bottom: 50px;
+    font-size :65px;
+    font-weight: 400;
+}
+#d3{
+    text-align: center;
+    font-size: x-large;
+    font-weight: 400;
+    padding-top: 20px;
+}
+#d4{
+    /* align-items: center; */
+    height: 55px;
+    width: 160px;
+    color: white;
+    background-color: black;
+    font-size: large;
+    background-size: cover;
+    cursor: pointer;
+    /* display: flexbox; */
+}
+#d4:hover{
+    color: black;
+    background-color: grey;
+}
+
+
+#d5{
+    padding-top: 25px;
+    align-items: center;
+    text-align: center;
+    color: white;
+    /* display: flex; */
+    /* flex-wrap: wrap; */
+}
+
+
+#d6{
+    background-color: rgba(250, 235, 215, 0.223);
+    height: 600px;
+
+}
+
+#d7{
+    background-color: rgba(97, 91, 103, 0.096);
+    height: 600px;
+}
+.c3{
+    font-weight: 100;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-size: 36px;
+}
+.c4{
+    font-weight: 10;
+    font-size: larger;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding-bottom: 15px;
+    padding-top: 25px;
+}
+.c8{
+    width: 50%;
+    padding: 10%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.c9{
+    width: 50%;
+    padding: 10%;
+    padding-left: 200px;
+    padding-bottom: 25px;
+     display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+.c08{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin-bottom: 50px;
+}
+.c09{
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: row-reverse;
+}
+
+#img1{
+    padding-top: 250px;
+    height: 180px;
+    width: 180px;
+}
+
+#img2{
+    padding-top: 250px;
+    height: 180px;
+    width: 180px;
+    padding-left: 150px;
+}
+
+article{
+    text-align: center;
+    background-color: rgb(98, 97, 97) ;
+    padding: 85px;
+    font-size: x-large;
+    color: whitesmoke;
+    font-family: "Montserrat", sans-serif;
+ }
+
+ footer{
+    padding: 100px; 
+    margin: 10px;
+    align-items: center;
+ }
+ #iconsdiv{
+    font-size: x-large;
+    cursor: pointer;
+    /* padding-bottom:  25px; */
+    color: rgb(105, 105, 105);
+    display: flex;
+    flex-wrap: wrap;
+    /* align-items: center; */
+    /* margin: 10px; */
+    /* padding-top: 30px; */
+    /* padding-bottom: 30px; */
+    /* padding-left: 43.5%; */
+ }
+ 
+#footerdiv{
+    /* text-align: center; */
+    color:rgb(105, 105, 105);
+    font-size:large;
+   
+}
+/* #footerdiv p a:link{
+    color: rgb(105, 105, 105);
+} */
+
+#icon1:hover{
+    color: rgba(12, 12, 160, 0.91);
+}
+#icon2:hover{
+    color: rgb(164, 23, 133);
+}
+#icon3:hover{
+    color: yellow;
+}
+#icon4:hover{
+    color: rgb(235, 0, 39);
+}
+#icon5:hover{
+    color: black;
+}
+#icon6:hover{
+    color: rgb(49, 49, 230);
+}
+.c11{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
